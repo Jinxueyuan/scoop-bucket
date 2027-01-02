@@ -1,12 +1,12 @@
 {
-    "version": "1.0.13",
+    "version": "1.0.14",
     "description": "Smooth Desktop shell for Windows",
     "homepage": "https://github.com/laroping/smooth-desktop",
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/laroping/smooth-desktop/releases/download/v1.0.13/smooth-desktop.exe",
-            "hash": "6dd6c197ee82c71653646b1e4e58e870c657e60714ff551612fa4cb74754fc03"
+            "url": "https://github.com/laroping/smooth-desktop/releases/download/v1.0.14/smooth-desktop.exe",
+            "hash": "1b2d59f12eaa504a4caa560f479b7840a4ea74475ee9ad4255a88d5b1f781b88"
         }
     },
     "bin": "smooth-desktop.exe",
